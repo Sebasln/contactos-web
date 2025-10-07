@@ -20,6 +20,12 @@ document.addEventListener("DOMContentLoaded", function () {
 
     addContactButton.addEventListener("click", toggleContactForm);
 
+    emailInput.addEventListener('keydown', function (event) {
+        if (event.key === 'Enter') {
+            saveButton.click();
+        }
+    });
+
     saveButton.addEventListener("click", function () {
         const name = nameInput.value.trim();
         const email = emailInput.value.trim();
